@@ -1,0 +1,719 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Day 1 - Introduction to Web Development</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #cbd5e1;
+        }
+
+        nav {
+            background-color: #1e40af;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 25px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: #1d4ed8;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #334155;
+            margin-top: 15px;
+        }
+
+        h4, h5, h6 {
+            color: #475569;
+            margin-top: 10px;
+        }
+
+        p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        ul {
+            padding-left: 25px;
+            margin-bottom: 12px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .highlight {
+            background-color: #eff6ff;
+            padding: 15px;
+            border-left: 4px solid #2563eb;
+            border-radius: 5px;
+            margin-top: 12px;
+        }
+
+        .architecture {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .layer {
+            padding: 18px;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .presentation {
+            background-color: #2563eb;
+        }
+
+        .application {
+            background-color: #7c3aed;
+        }
+
+        .data {
+            background-color: #059669;
+        }
+
+        .arrow {
+            font-size: 25px;
+            font-weight: bold;
+            color: #475569;
+        }
+
+        .flow {
+            background-color: #f8fafc;
+            padding: 18px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #cbd5e1;
+            margin-top: 15px;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            section {
+                padding: 18px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Website Header -->
+
+    <header>
+        <h1>Introduction to Web Development</h1>
+        <p>Day 1 - My Frontend Development Learning</p>
+        <p>Created by: Balaga Nikhil</p>
+    </header>
+
+    <!-- Navigation Bar -->
+
+    <nav>
+        <a href="#web">Web Basics</a>
+        <a href="#frontend">Frontend</a>
+        <a href="#backend">Backend</a>
+        <a href="#database">Database</a>
+        <a href="#architecture">Architecture</a>
+    </nav>
+
+    <main>
+
+        <!-- Web Development Introduction -->
+
+        <section id="web">
+
+            <h2>1. What is Web Development?</h2>
+
+            <p>
+                Web development is the process of creating and maintaining
+                websites and web applications. It involves frontend
+                development, backend development, database management
+                and communication through APIs.
+            </p>
+
+            <h3>What is a Web Page?</h3>
+
+            <p>
+                A web page is a single document available on the internet
+                that can contain text, images, videos, links and other
+                multimedia content. For example, a Home page, About page
+                and Contact page are individual web pages.
+            </p>
+
+            <h3>What is a Website?</h3>
+
+            <p>
+                A website is a collection of related web pages connected
+                through navigation and hosted under a common domain name.
+                For example, an educational website may contain Home,
+                Courses, About Us and Contact Us pages.
+            </p>
+
+            <h3>Difference Between a Web Page and a Website</h3>
+
+            <p>
+                A web page represents a single document, whereas a website
+                contains multiple related web pages. A web page is a part
+                of a website.
+            </p>
+
+        </section>
+
+        <!-- Frontend Development -->
+
+        <section id="frontend">
+
+            <h2>2. What is Frontend Development?</h2>
+
+            <p>
+                Frontend development is the process of creating the
+                user interface of a website or web application.
+                It is the part of a website that users can see and
+                interact with directly. It includes the layout,
+                design, buttons, images, forms and navigation.
+                HTML, CSS and JavaScript are the three core
+                frontend technologies.
+            </p>
+
+            <h3>HTML - HyperText Markup Language</h3>
+
+            <p>
+                HTML stands for HyperText Markup Language. It is used
+                to create the basic structure and content of a web page.
+                HyperText means text that contains links to other
+                documents or resources. Markup means using tags and
+                elements to define how content is structured.
+            </p>
+
+            <h4>Basic Structure of HTML</h4>
+
+            <p>
+                Every HTML document contains a document declaration,
+                an HTML root element, a head section and a body section.
+                The DOCTYPE declaration tells the browser to use
+                HTML5 standards. The head contains metadata and the
+                document title, while the body contains the visible
+                content of the web page.
+            </p>
+
+            <h3>CSS - Cascading Style Sheets</h3>
+
+            <p>
+                CSS stands for Cascading Style Sheets. It is used
+                to style and design HTML elements. CSS controls
+                colors, fonts, backgrounds, spacing, borders,
+                layouts and responsiveness. It makes web pages
+                visually attractive and user-friendly.
+            </p>
+
+            <h3>JavaScript</h3>
+
+            <p>
+                JavaScript is a programming language used to make
+                web pages interactive and dynamic. It helps us
+                handle button clicks, form validation, animations,
+                user interactions and fetching data from APIs.
+            </p>
+
+            <div class="highlight">
+                <h4>Three Core Frontend Technologies</h4>
+                <ul>
+                    <li>HTML - Provides the structure of a web page.</li>
+                    <li>CSS - Provides the styling and appearance.</li>
+                    <li>JavaScript - Provides functionality and interactivity.</li>
+                </ul>
+            </div>
+
+            <h3>React.js - Frontend Library</h3>
+
+            <p>
+                React.js is a JavaScript library used to build
+                interactive user interfaces. It allows developers
+                to create reusable components and manage application
+                data efficiently. It is commonly used for developing
+                modern single-page applications.
+            </p>
+
+            <h3>Frontend Development Tools</h3>
+
+            <ul>
+                <li>VS Code - Code editor used to write and manage code.</li>
+                <li>Live Server - Runs a local development server and
+                    automatically refreshes the browser when files change.</li>
+                <li>ESLint - Identifies coding problems and maintains
+                    consistent JavaScript code quality.</li>
+                <li>ES7+ React/Redux/React-Native Snippets - VS Code
+                    extension that provides shortcuts for writing
+                    JavaScript and React code.</li>
+            </ul>
+
+        </section>
+
+        <!-- Backend Development -->
+
+        <section id="backend">
+
+            <h2>3. What is Backend Development?</h2>
+
+            <p>
+                Backend development is the server-side part of a
+                website or web application. It handles business
+                logic, user authentication, data processing,
+                database operations and communication with the
+                frontend through APIs. Users generally do not
+                directly see the backend processes.
+            </p>
+
+            <h3>Python - Backend Programming Language</h3>
+
+            <p>
+                Python is a high-level, interpreted programming
+                language known for its simple syntax and readability.
+                It can be used for backend development, automation,
+                data analysis, artificial intelligence and machine
+                learning.
+            </p>
+
+            <h3>Flask - Backend Framework</h3>
+
+            <p>
+                Flask is a lightweight Python web framework used
+                to develop web applications and REST APIs.
+                It provides flexibility and allows developers
+                to add the required features according to
+                application needs.
+            </p>
+
+            <h3>FastAPI - Backend Framework</h3>
+
+            <p>
+                FastAPI is a modern Python framework used to build
+                high-performance APIs. It supports asynchronous
+                programming, automatic API documentation and
+                data validation. It is useful for developing
+                scalable backend applications.
+            </p>
+
+            <h3>Other Backend Technologies</h3>
+
+            <ul>
+                <li>Django - A full-featured Python web framework.</li>
+                <li>Node.js - A JavaScript runtime used for server-side development.</li>
+                <li>Express.js - A backend web framework for Node.js.</li>
+                <li>Spring Boot - A Java-based backend framework.</li>
+            </ul>
+
+        </section>
+
+        <!-- Database -->
+
+        <section id="database">
+
+            <h2>4. What is a Database?</h2>
+
+            <p>
+                A database is an organized collection of data
+                stored electronically. It helps applications
+                store, retrieve, update and delete information.
+                For example, a student management application
+                stores student names, roll numbers, marks
+                and contact details in a database.
+            </p>
+
+            <h3>Types of Databases</h3>
+
+            <h4>1. Relational Databases - SQL</h4>
+
+            <p>
+                Relational databases store data in tables
+                consisting of rows and columns. They use SQL
+                (Structured Query Language) to manage and
+                retrieve data.
+            </p>
+
+            <ul>
+                <li>MySQL</li>
+                <li>PostgreSQL</li>
+                <li>Oracle Database</li>
+                <li>Microsoft SQL Server</li>
+            </ul>
+
+            <h4>2. Non-Relational Databases - NoSQL</h4>
+
+            <p>
+                NoSQL databases store data in flexible formats
+                such as documents, key-value pairs and other
+                structures. They are useful for applications
+                that need flexible data models.
+            </p>
+
+            <ul>
+                <li>MongoDB</li>
+                <li>Redis</li>
+                <li>Cassandra</li>
+            </ul>
+
+        </section>
+
+        <!-- APIs -->
+
+        <section>
+
+            <h2>5. What is an API?</h2>
+
+            <p>
+                API stands for Application Programming Interface.
+                It acts as a communication bridge between
+                different software applications. In web
+                development, APIs allow the frontend to send
+                requests to the backend and receive responses.
+                The backend can communicate with the database
+                and return the required information to the frontend.
+            </p>
+
+            <h3>Common HTTP Methods</h3>
+
+            <ul>
+                <li>GET - Used to retrieve data.</li>
+                <li>POST - Used to create new data.</li>
+                <li>PUT - Used to update existing data completely.</li>
+                <li>PATCH - Used to partially update data.</li>
+                <li>DELETE - Used to delete data.</li>
+            </ul>
+
+            <h3>How Frontend, Backend and Database Work Together</h3>
+
+            <p>
+                When a user performs an action on a website,
+                the frontend sends an API request to the backend.
+                The backend processes the request and communicates
+                with the database if data is required. The database
+                returns the result to the backend. Finally,
+                the backend sends a response to the frontend,
+                and the frontend displays the result to the user.
+            </p>
+
+            <div class="flow">
+                <h4>Communication Flow</h4>
+                <p><strong>Client / Browser</strong></p>
+                <p>↓</p>
+                <p><strong>Frontend (HTML, CSS, JavaScript)</strong></p>
+                <p>↓ API Request</p>
+                <p><strong>Backend (Python, Flask / FastAPI)</strong></p>
+                <p>↓ Database Query</p>
+                <p><strong>Database (MySQL / PostgreSQL)</strong></p>
+                <p>↓ Result</p>
+                <p><strong>Backend → Frontend → User</strong></p>
+            </div>
+
+        </section>
+
+        <!-- Static and Dynamic Pages -->
+
+        <section>
+
+            <h2>6. Static and Dynamic Web Pages</h2>
+
+            <h3>Static Web Page</h3>
+
+            <p>
+                A static web page displays fixed content to users.
+                Its content generally remains the same unless
+                a developer manually changes the HTML or other
+                files. Static pages are commonly developed using
+                HTML and CSS and can also use JavaScript.
+                Example: A simple personal portfolio or
+                an informational page.
+            </p>
+
+            <h3>Dynamic Web Page</h3>
+
+            <p>
+                A dynamic web page displays content that can
+                change based on user input, database information,
+                user authentication or other conditions.
+                It commonly uses frontend technologies,
+                backend programming and databases.
+                Example: An online shopping website that displays
+                products based on database information.
+            </p>
+
+            <div class="highlight">
+                <h4>Difference</h4>
+                <p>
+                    Static pages display mostly fixed content,
+                    whereas dynamic pages can display updated
+                    and personalized content based on user
+                    interactions and application data.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Three Tier Architecture -->
+
+        <section id="architecture">
+
+            <h2>7. Three-Tier Architecture</h2>
+
+            <p>
+                Three-tier architecture is a software design
+                approach that divides an application into
+                three separate layers: Presentation Layer,
+                Application Layer and Data Layer. Each layer
+                has its own responsibility, making applications
+                easier to develop, maintain and manage.
+            </p>
+
+            <div class="architecture">
+
+                <div class="layer presentation">
+                    <h3>1. Presentation Layer</h3>
+                    <p>
+                        Frontend - HTML, CSS, JavaScript, React.js
+                    </p>
+                    <p>
+                        Responsible for displaying the user
+                        interface and accepting user input.
+                    </p>
+                </div>
+
+                <div class="arrow">↓ ↑</div>
+
+                <div class="layer application">
+                    <h3>2. Application Layer</h3>
+                    <p>
+                        Backend - Python, Flask, FastAPI
+                    </p>
+                    <p>
+                        Responsible for processing requests,
+                        applying business logic and communicating
+                        with the database.
+                    </p>
+                </div>
+
+                <div class="arrow">↓ ↑</div>
+
+                <div class="layer data">
+                    <h3>3. Data Layer</h3>
+                    <p>
+                        Database - MySQL, PostgreSQL, MongoDB
+                    </p>
+                    <p>
+                        Responsible for storing, retrieving,
+                        updating and managing application data.
+                    </p>
+                </div>
+
+            </div>
+
+            <h3>Client, Server and Database</h3>
+
+            <p>
+                The client is the user's device or web browser
+                that sends requests to an application. The server
+                receives and processes those requests using
+                backend logic. The database stores and manages
+                the application's information. These three
+                components work together to provide the
+                required information to the user.
+            </p>
+
+            <ul>
+                <li>Client - Sends requests and displays responses.</li>
+                <li>Server - Processes requests and executes business logic.</li>
+                <li>Database - Stores and manages application data.</li>
+            </ul>
+
+        </section>
+
+        <!-- Frameworks -->
+
+        <section>
+
+            <h2>8. What is a Framework?</h2>
+
+            <p>
+                A framework is a pre-built structure that provides
+                tools, libraries and guidelines to develop
+                applications efficiently. It helps developers
+                avoid writing everything from scratch and
+                provides a standard way to organize code.
+            </p>
+
+            <h3>Frontend Libraries and Frameworks</h3>
+
+            <ul>
+                <li>React.js - JavaScript library for building user interfaces.</li>
+                <li>Angular - Frontend framework developed using TypeScript.</li>
+                <li>Vue.js - JavaScript framework for building user interfaces.</li>
+            </ul>
+
+            <h3>Backend Frameworks</h3>
+
+            <ul>
+                <li>Flask - Lightweight Python web framework.</li>
+                <li>FastAPI - Modern Python framework for API development.</li>
+                <li>Django - Full-featured Python web framework.</li>
+                <li>Express.js - Backend framework for Node.js.</li>
+            </ul>
+
+        </section>
+
+        <!-- HTML Headings -->
+
+        <section>
+
+            <h2>9. HTML Heading Elements</h2>
+
+            <p>
+                HTML provides six heading elements, starting
+                from h1 to h6. The h1 element represents the
+                highest-level heading, while h6 represents
+                the lowest-level heading. These elements
+                organize content into a proper hierarchy.
+            </p>
+
+            <h1>H1 - Main Heading</h1>
+            <h2>H2 - Section Heading</h2>
+            <h3>H3 - Subsection Heading</h3>
+            <h4>H4 - Fourth Level Heading</h4>
+            <h5>H5 - Fifth Level Heading</h5>
+            <h6>H6 - Sixth Level Heading</h6>
+
+            <div class="highlight">
+                <p>
+                    Important: HTML supports only six heading
+                    levels (h1 to h6). Tags such as h7, h8 and
+                    h9 are not valid HTML heading elements.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Summary -->
+
+        <section>
+
+            <h2>10. Day 1 Learning Summary</h2>
+
+            <p>
+                Today I learned the fundamentals of web development,
+                including web pages, websites, frontend development,
+                backend development, databases and APIs. I understood
+                the roles of HTML, CSS and JavaScript in frontend
+                development and learned about Python, Flask and
+                FastAPI for backend development. I also learned
+                about SQL and NoSQL databases, static and dynamic
+                web pages, frameworks and three-tier architecture.
+                Finally, I understood how the client, server and
+                database communicate with each other to build
+                a complete web application.
+            </p>
+
+            <h3>My Goal</h3>
+
+            <p>
+                My goal is to become a skilled full-stack developer
+                by learning frontend technologies, backend
+                development, database management and API
+                integration, and by building real-world
+                web applications.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Day 1 - Frontend Development Learning</p>
+        <p>Created by Balaga Nikhil | Happy Learning!</p>
+    </footer>
+
+</body>
+</html>
