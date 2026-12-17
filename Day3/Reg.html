@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>Codegnan Student Registration Form</h1>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <h2>Personal Information</h2>
+
+        <label for="name">Enter Your Name:</label>
+        <input type="text" id="name" name="username" required>
+        <br><br>
+        
+        <label for="password">Enter Password:</label>
+        <input type="password" id="password" name="password" required>
+        <br><br>
+
+        <label for="email">Enter Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="phone">Enter Phone Number:</label>
+        <input type="tel" id="phone" name="phone">
+        <br><br>
+
+        <label for="dob">Select Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <label for="slot">Select Class Slot:</label>
+        <input type="datetime-local" id="slot" name="slot" required>
+        <br><br>
+
+        <label for="week">Select Training Week:</label>
+        <input type="week" id="week" name="week">
+        <br><br>
+
+        <label for="month">Select Joining Month:</label>
+        <input type="month" id="month" name="month">
+        <br><br>
+
+        <label for="age">Enter Your Age:</label>
+        <input type="number" id="age" name="age" min="18" max="60">
+        <br><br>
+
+        <h2>Course Information</h2>
+
+        Select Your Stack:
+        <br>
+
+        <input type="radio" id="pfs" name="stack" value="PFS">
+        <label for="pfs">Python Full Stack</label>
+        <br>
+
+        <input type="radio" id="jfs" name="stack" value="JFS">
+        <label for="jfs">Java Full Stack</label>
+        <br>
+
+        <input type="radio" id="da" name="stack" value="Data Analytics">
+        <label for="da">Data Analytics</label>
+        <br>
+
+        <input type="radio" id="mern" name="stack" value="MERN">
+        <label for="mern">MERN Stack</label>
+        <br><br>
+
+        Select Your Skills:
+        <br>
+
+        <input type="checkbox" id="html" name="skills[]" value="HTML">
+        <label for="html">HTML</label>
+        <br>
+
+        <input type="checkbox" id="css" name="skills[]" value="CSS">
+        <label for="css">CSS</label>
+        <br>
+
+        <input type="checkbox" id="javascript" name="skills[]" value="JavaScript">
+        <label for="javascript">JavaScript</label>
+        <br>
+
+        <input type="checkbox" id="python" name="skills[]" value="Python">
+        <label for="python">Python</label>
+        <br>
+
+        <input type="checkbox" id="mysql" name="skills[]" value="MySQL">
+        <label for="mysql">MySQL</label>
+        <br><br>
+
+        <label for="qualification">Select Your Qualification:</label>
+        <select name="qualification" id="qualification">
+            <option value="">Select Qualification</option>
+            <option value="BTech">B.Tech</option>
+            <option value="MCA">MCA</option>
+            <option value="MBA">MBA</option>
+            <option value="MSc">M.Sc</option>
+        </select>
+        <br><br>
+
+        <h2>Additional Information</h2>
+
+        <label for="resume">Upload Your Resume:</label>
+        <input type="file" id="resume" name="resume">
+        <br><br>
+
+        <label for="search">Search Your Favourite Technology:</label>
+        <input type="search" id="search" name="search">
+        <br><br>
+
+        <label for="expertise">Select Your Expertise:</label>
+        <input type="range" id="expertise" name="expertise" min="0" max="10">
+        <br><br>
+
+        <label for="linkedin">Enter Your LinkedIn URL:</label>
+        <input type="url" id="linkedin" name="linkedin">
+        <br><br>
+
+        <label for="description">Describe About Yourself:</label>
+        <br>
+        <textarea id="description" name="description" rows="5" cols="40"></textarea>
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
