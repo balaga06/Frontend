@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codegnan Student Dashboard</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header, footer {
+            background: navy;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .hero {
+            background: linear-gradient(to right, navy, royalblue, purple);
+            color: white;
+            padding: 70px 30px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            background: orange;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            background: darkorange;
+            transform: translateY(-5px);
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .stats {
+            background: lightblue;
+        }
+
+        .card {
+            display: inline-block;
+            width: 220px;
+            padding: 25px;
+            margin: 12px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+            transition: all 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 5px 15px gray;
+        }
+
+        .card h2 {
+            color: royalblue;
+            margin-bottom: 10px;
+        }
+
+        .courses {
+            background: whitesmoke;
+        }
+
+        .courses .card {
+            border: 2px solid lightblue;
+        }
+
+        .activities {
+            background: lightyellow;
+        }
+
+        .activities .card {
+            background: lightgreen;
+        }
+
+        .placement {
+            padding: 50px;
+            background: linear-gradient(to right, lightblue, lightgreen);
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <h1>Codegnan Student Portal</h1>
+
+        <br>
+
+        <a href="#home">Home</a>
+        <a href="#stats">Statistics</a>
+        <a href="#courses">Courses</a>
+        <a href="#activities">Activities</a>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+        <h1>Welcome to Codegnan</h1>
+
+        <p>Learn New Technologies and Build Your Career</p>
+
+        <button>Explore Courses</button>
+    </section>
+
+    <section class="section stats" id="stats">
+        <h1>My Learning Dashboard</h1>
+        <div class="card">
+            <h2>85%</h2>
+            <p>Attendance</p>
+        </div>
+        <div class="card">
+            <h2>25</h2>
+            <p>Daily Tests</p>
+        </div>
+        <div class="card">
+            <h2>10</h2>
+            <p>Projects</p>
+        </div>
+    </section>
+
+
+    <section class="section courses" id="courses">
+
+        <h1>Available Courses</h1>
+
+        <div class="card">
+            <h2>PFS</h2>
+            <p>Python Full Stack Development</p>
+            <button>View Course</button>
+        </div>
+
+        <div class="card">
+            <h2>JFS</h2>
+            <p>Java Full Stack Development</p>
+            <button>View Course</button>
+        </div>
+
+        <div class="card">
+            <h2>DA</h2>
+            <p>Data Analytics</p>
+            <button>View Course</button>
+        </div>
+
+    </section>
+
+    <section class="section activities" id="activities">
+
+        <h1>Student Activities</h1>
+
+        <div class="card">
+            <h2>Daily Tests</h2>
+            <p>Improve your coding skills through daily practice.</p>
+        </div>
+
+        <div class="card">
+            <h2>Mock Interviews</h2>
+            <p>Prepare for technical and HR interviews.</p>
+        </div>
+
+        <div class="card">
+            <h2>Live Classes</h2>
+            <p>Learn concepts through classes and recordings.</p>
+        </div>
+
+    </section>
+
+
+    <section class="placement">
+
+        <h1>Placement Preparation</h1>
+
+        <p>Practice coding, attend mock interviews and explore job opportunities.</p>
+
+        <button>Explore Jobs</button>
+
+    </section>
+
+    <footer>
+        <h2>Codegnan</h2>
+        <p>Learn | Practice | Develop | Succeed</p>
+        <p>© 2026 Codegnan Student Portal</p>
+    </footer>
+
+</body>
+</html>

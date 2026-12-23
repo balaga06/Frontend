@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        header,footer{
+            background-color: navy;
+            padding:30px;
+            text-align:center;
+        }
+        header button{
+            background-color:rgb(89, 89, 225);
+            padding:20px;
+            color:white;
+            border:none;
+            border-radius:10px;
+            margin:8px;
+            transition:all 0.3s;
+        }
+        header button:hover{
+            background:rgb(62,62,205);
+            transform:translate(0px,-5px)
+        }
+        .s1{
+            height:600px;
+            background:linear-gradient(rgba(0,0,0,0.0),rgba(0,0,0.5)),url('jntukmainhomebg.png');
+            color:white;
+            background-size:100% 100%;
+            padding: 250px 200px;
+            text-align:center;
+            font-size:1.3rem;
+        }
+        .s2{
+            text-align: center;
+            padding:40px
+        }
+        .box{
+            color:white;
+            font-weight: 900;
+            font-size:1.3rem;
+            width:15%;
+            padding:50px;
+            margin:10px;
+            display: inline-block;
+            border-radius: 10px;
+            box-shadow: 0px 0px 5px black;
+
+        }
+        .container{
+            padding:30px;
+        }
+        .s3{
+            text-align: center;
+            padding:40px;
+            background:whitesmoke;
+        }
+        .card{
+            width:30%;
+            border:2px solid blue;
+            background-color:white;
+            font-weight: 900;
+            font: size 1.2rem;
+            line-height: 1.4;
+            width:15%;
+            padding:30px;
+            margin:10px;
+            display: inline-block;
+            border-radius: 10px;
+            transition: all 0.5s;
+        }
+        .card:hover{
+            transform:translate(0,-15px);
+            transform: rotate(360deg);
+        }
+        .s4{
+        padding: 20px 180px;
+        text-align:center;
+        }
+        .s4box{
+        background:lightslategray;
+        padding:10px;
+        margin:10px;
+        }
+       
+    </style>
+</head>
+<body>
+    <header>
+        <button>Home</button>
+        <button>About</button>
+        <button>Services</button>
+        <button>Contact</button>
+    </header>
+    <section class="s1">
+        <h1>Learn CSS Through Projects</h1>
+        <p>This project demonstrates CSS colors, Backgrounds,
+            Flexbox, Box Model, Typography, Shadows, and Responsive Design in one modern webpage.
+        </p>
+    </section>
+    <section class="s2">
+        <h1> CSS Colors</h1>
+        <div class="container">
+            <div class="box" style="background-color: red">Red</div>
+            <div class="box" style="background-color: blue">Blue</div>
+            <div class="box" style="background-color: green">Green</div>
+            <div class="box" style="background-color: violet">Violet</div>
+        </div>
+    </section>
+    <section class="s3">
+        <h1> CSS Box Model</h1>
+        <div class="parent">
+            <div class="card">
+                <h3>Card one</h3>
+                <p>Padding creates space inside the element Padding creates space inside the element</p>
+            </div>
+
+            <div class="card">
+                <h3>Card one</h3>
+                <p>Padding creates space inside the element Padding creates space inside the element</p>
+            </div>
+
+            <div class="card">
+                <h3>Card one</h3>
+                <p>Padding creates space inside the element Padding creates space inside the element</p>
+            </div>
+        </div>
+    </section>
+    <section class="s4">
+        <h1>😂CSS Fonts</h1>
+        <div class="s4box">Light Font Weight (300)</div>
+        <div class="s4box">Light Font Weight (300)</div>
+        <div class="s4box">Light Font Weight (300)</div>
+        <p style="background-color: aqua" > This Paragraph demonstrates font-family, font-size, letter-spacing</p>
+    </section>
+    <footer>
+    |    @ 2026 CSS Learning Project | Designed for Frontend Practice|
+    </footer>
+</body>
+</html>
