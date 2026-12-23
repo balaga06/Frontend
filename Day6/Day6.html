@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <style>
+        div p{
+            border:2px solid blue;
+        }
+        div>p{
+            border:2px solid red;
+        }
+        p{
+            border:2px solid green;
+            background:lightblue;
+            width:100%;
+            height:400px;
+            padding:20px;
+            margin:20px;
+        }
+        span{
+            border:2px solid yellow;
+            background:lightgreen;
+            width:50%;
+            height:50px;
+            padding:20px;
+            margin:20px;
+            display:inline-block;
+        }
+        p{
+            color:navy;
+            text-align:center;
+            text-align:justify;
+            text-align:justify-all;
+            text-align:right;
+            text-align:left;
+            text-align:start;
+            letter-spacing:10px;
+            word-spacing:20px;
+            line-height:50px;
+            text-transform:uppercase;
+            text-transform:lowercase;
+            text-transform:capitalize;  
+            text-indent:50px;
+        box-shadow: 5px 5px 2px red;
+    font: size 1.3em;;
+    font-family: cursive;
+    font-weight: bold;
+    font-style: italic;
+    font-variant: small-caps;
+    font-stretch: condensed;
+        }
+        h2{
+            text-shadow: 5px 5px 1px red;
+        }
+        h1{
+            text-shadow: 3px 3px 1px green;
+            text-decoration: underline;
+            text-decoration: overline;
+            text-decoration: line-through;
+            text-decoration: none;
+            text-decoration: wavy;
+            text-decoration: dotted;
+            text-decoration: dashed;
+            text-decoration: double;
+            text-decoration: solid;
+            text-decoration-color:red;
+            text-decoration-color:blue;
+            text-decoration-color:green;
+            text-decoration-color:black;
+            text-decoration-thickness:auto;
+            text-decoration-thickness:from-font;
+            text-decoration-thickness:length;
+        }
+    </style> -->
+    <style>
+        .card img{
+            width:100%;
+            height:300px;
+        }
+        .Parent{
+            text-align: center;
+        }
+        .card{
+            text-align: center;
+            background: lightpink;
+            width: 30%;
+            display: inline-block;
+            padding: 10px;
+            margin: 10px;
+            box-shadow: 0px 0px 8px 1px black;
+
+            transition: all 0.5s;
+        }
+        .card:hover{
+            background: lightblue;
+            color: black;
+            transform: translate(-20px,-20px);
+            transform: scale(1.1);
+            transform: rotate(360deg);
+            box-shadow: 0px 0px 15px 5px black;
+        }
+        .container{
+            color:white;
+            text-align: center;
+            background:lightsalmon;
+            height:500px;
+            background-image:url('Untitled.jpg');
+            background-repeat:no-repeat;
+            background-size:cover;
+            background-size:contain;
+            background-size:100% 100%; 
+        }
+    </style>
+</head>
+<body>
+    <!-- 
+    combinators:
+    It is used target html elements based on their relationship with other elements in the document tree.
+    There are four types of combinators:
+    Descendant combinator (space): It selects elements that are descendants of a specified element.
+    Child combinator (>): It selects elements that are direct children of a specified element.
+    Adjacent sibling combinator (+): It selects elements that are immediately preceded by a specified element.
+    General sibling combinator (~): It selects elements that are preceded by a specified element, regardless of whether they are adjacent or not.
+
+
+    inline block inline-block:
+    inline-block is a value for the display property in CSS that combines characteristics of both inline and block elements. It allows an element to flow inline with other elements while still maintaining block-level properties, such as setting width and height.
+    display: inline-block; allows an element to be treated as an inline element, meaning it can sit alongside other elements on the same line, but it also allows you to set width and height, which is typically associated with block-level elements. This makes inline-block useful for creating layouts where you want elements to be aligned horizontally while still having control over their dimensions.
+    display:block; allows an element to be treated as a block-level element, meaning it will start on a new line and take up the full width available. Block elements can have their width and height set, and they can contain other block or inline elements.
+    display:inline; allows an element to be treated as an inline element, meaning it will flow within the text and not start on a new line. Inline elements cannot have their width and height set, and they typically only contain text or other inline elements.
+    display:inline block; allows an element to be treated as an inline-block element, meaning it will flow inline with other elements but can also have its width and height set. This is useful for creating elements that need to be aligned horizontally while still having control over their dimensions.
+    
+
+    text properties:
+    text-align: This property specifies the horizontal alignment of text within an element. It can take values like left, right, center, or justify.
+    text-decoration: This property allows you to add decorative elements to text, such as underlines
+    letter-spacing: This property controls the spacing between individual letters in text. It can be set to a specific length or value, allowing you to increase or decrease the space between characters.
+    word-spacing: This property controls the spacing between words in text. Similar to letter-spacing, it can be set to a specific length or value to adjust the space between words.
+    line-height: This property sets the height of a line of text, affecting the vertical spacing between lines. It can be specified as a number, length, or percentage.
+    text-transform: This property allows you to control the capitalization of text. It can be set to values like uppercase, lowercase, capitalize, or none.
+    text-indent: This property specifies the indentation of the first line of text within an element. It can be set to a specific length or value, allowing you to create indents for paragraphs or other text blocks.
+    text-shadow: This property adds shadow effects to text, allowing you to create depth and visual interest. It can be set with values for horizontal and vertical offsets, blur radius, and color.
+    text-overflow: This property controls how overflowed text is displayed when it exceeds the boundaries of its container. It can be set to values like clip, ellipsis, or fade, allowing you to manage the visibility of overflowing text.
+    text-decoration-line: This property specifies which line decorations should be applied to text, such as underline, overline, or line-through. It can be combined with other text-decoration properties to create various effects.
+    text-decoration-style: This property allows you to specify the style of text decorations, such as solid, dotted, dashed, double, or wavy. It can be used in conjunction with text-decoration-line to create different visual effects.
+    text-decoration-color: This property allows you to set the color of text decorations, such as underlines or overlines. It can be specified using color names, hexadecimal values, RGB values, or other color formats.
+    text-decoration-thickness: This property allows you to control the thickness of text decorations, such as underlines or overlines. It can be set to values like auto, from-font, or specific lengths, allowing you to customize the appearance of text decorations.
+    text-decoration-skip-ink: This property determines whether the ink of text decorations should skip over descenders (the parts of letters that extend below the baseline) or not. It can be set to values like auto, none, or all, allowing you to control how text decorations interact with letterforms.
+
+    font properties:
+    font-size: This property specifies the size of the font used for text within an element. It can be set using various units, such as pixels (px), ems (em), rems (rem), percentages (%), or keywords like small, medium, large, etc.
+    font-family: This property defines the typeface or font family to be used for text within an element. It can be set to specific font names (e.g., Arial, Times New Roman) or generic font families (e.g., serif, sans-serif, monospace).
+    font-weight: This property controls the thickness or boldness of the font used for text within an element. It can be set to values like normal, bold, bolder, lighter, or numeric values (100 to 900) to specify different levels of font weight.
+    font-style: This property determines the style of the font used for text within an element. It can be set to values like normal, italic, or oblique, allowing you to apply different styles to the text.
+    font-variant: This property allows you to control the use of alternate glyphs or small caps for text within an element. It can be set to values like normal, small-caps, or other specific variants, depending on the font being used.
+    font-stretch: This property allows you to control the width or stretch of the font used for text within an element. It can be set to values like normal, condensed, expanded, or specific percentages, allowing you to adjust the horizontal spacing of the text.
+    font-kerning: This property controls the use of kerning, which is the adjustment of space between specific pairs of characters in text. It can be set to values like auto, normal, or none, allowing you to enable or disable kerning for improved text appearance.
+    font-feature-settings: This property allows you to enable or disable specific typographic features of a font, such as ligatures, small caps, or stylistic alternates. It can be set using specific feature tags or values, depending on the font being used.
+
+    background properties
+    hover effects
+    transitions -->
+    <!-- <div>   
+        <p>Paragraph1</p>
+        <h1>
+            <p>Paragraph2</p>
+        </h1>
+    </div>
+    <p>
+        Loren ipsum<span> dolor </span> sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.
+    </p>
+    <p>
+        CONTENT
+    </p>
+    <h2>
+        paragraph3 
+    </h2>
+    <h1>
+        paragraph4
+    </h1> -->
+    <div class="parent">
+        <div class="card">
+            <div><img src="jntukmainhomebg.png" alt="Image"></div>
+            <h1>Python full stack development</h1>
+            <p>explore the world of Python full stack development.</p>
+            <button>view details</button>
+        </div> 
+        <div class="card">
+            <div><img src="Untitled.jpg" alt="Image"></div>
+            <h1>Java full stack development</h1>
+            <p>explore the world of Java full stack development.</p>
+            <button>view details</button>
+        </div> 
+        <div class="card">
+            <div><img src="vc.jpg" alt="Image"></div>
+            <h1>Frontend Development</h1>
+            <p>explore the world of frontend development.</p>
+            <button>view details</button>
+        </div>    
+    </div>
+    <div class="container">content</div>
+</body>
+</html>
