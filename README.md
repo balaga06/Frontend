@@ -182,46 +182,6 @@ Frontend-Development/
 
 ---
 
-## 💻 Practical Projects
-
-### 1. Personal Portfolio Website
-
-Created a personal portfolio to showcase my profile, technical skills, education, projects, achievements and contact information.
-
-**Technologies:** HTML
-
-### 2. Student Registration Form
-
-Practised HTML form elements and different input types to collect student registration details, including personal information, education and course selection.
-
-**Technologies:** HTML Forms
-
-### 3. CSS Practice Projects
-
-Created mini webpages to practise CSS selectors, colors, backgrounds, box model properties, card layouts, hover effects, transitions, transforms and Flexbox.
-
-**Technologies:** HTML, CSS
-
-### 4. Upcoming Project – E-Commerce Frontend
-
-Planning to develop an E-Commerce frontend application as part of my training.
-
-Expected features:
-
-- Responsive Homepage
-- Product Listing
-- Product Details
-- Product Search and Filtering
-- Shopping Cart
-- Login and Registration Interface
-- Checkout Interface
-- Order History
-- Admin Dashboard Interface
-
-**Planned Technologies:** HTML, CSS, Bootstrap, JavaScript and React.js.
-
----
-
 ## 📈 Daily Learning Progress
 
 My learning journey is ongoing. I regularly update this repository with classroom exercises, assignments and practical implementations.
